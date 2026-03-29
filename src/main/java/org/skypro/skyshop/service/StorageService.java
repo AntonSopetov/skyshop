@@ -18,7 +18,6 @@ public class StorageService {
     }
 
     private void initTestData() {
-        // Продукты
         UUID phoneId = UUID.randomUUID();
         products.put(phoneId, new SimpleProduct(phoneId, "Телефон", 50_000));
 
@@ -28,7 +27,6 @@ public class StorageService {
         UUID carId = UUID.randomUUID();
         products.put(carId, new FixPriceProduct(carId, "Машина"));
 
-        // Статьи
         UUID art1Id = UUID.randomUUID();
         articles.put(art1Id, new Article(art1Id, "О телефонах", "Телефоны бывают разные..."));
 
